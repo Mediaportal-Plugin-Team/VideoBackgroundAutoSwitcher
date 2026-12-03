@@ -1,4 +1,4 @@
-name: Test / VBAS
+name: Test / VBAS Plugin
 
 on:
   workflow_dispatch:
